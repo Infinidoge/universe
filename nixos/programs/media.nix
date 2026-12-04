@@ -6,7 +6,7 @@
     graphviz
     imagemagick
     mpv
-    pandoc
+    latest.pandoc # +table_attributes, NOTE: pinning in overrides causes mass rebuild
     yt-dlp
   ];
 
